@@ -1,0 +1,19 @@
+{
+  "wheel_id": 149,
+  "structure": "umbrella",
+  "slug": "garagedoorsrepairbrisbane-102",
+  "project": "garage-door-repairs-brisbane-costs-7264848b454712f8f1890ff9ea1a",
+  "parent_t1_ref": "garagedoorsrepairbrisbane-150",
+  "node_role": "feeder",
+  "money_target": "garagedoorsrepairbrisbane.com.au",
+  "primary_kw": "garage door repairs brisbane costs",
+  "intended_url": "https://sites-e470-2.web.app/garage-door-repairs-brisbane-costs-7264848b454712f8f1890ff9ea1a/",
+  "writeback_nonce": "15650ad76cb4f21f",
+  "links": [
+    {
+      "target_url": "https://garage-door-repairs-brisbane-ee57cffff6c077abd4b118d0c360980.surge.sh/",
+      "anchor": "garage door repairs brisbane",
+      "rel": "follow"
+    }
+  ]
+}
